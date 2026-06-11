@@ -1,0 +1,403 @@
+/* ===== Reset & Base ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+    Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+  color: #2c3e50;
+  background-color: #f5f6fa;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: #3498db;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover,
+a:focus-visible {
+  color: #2980b9;
+  text-decoration: underline;
+}
+
+a:focus-visible {
+  outline: 2px solid #3498db;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* ===== Color Scheme Variables ===== */
+:root {
+  --color-primary: #2c3e50;
+  --color-secondary: #3498db;
+  --color-accent: #e74c3c;
+  --color-bg: #f5f6fa;
+  --color-card-bg: #ffffff;
+  --color-text: #2c3e50;
+  --color-text-light: #7f8c8d;
+  --color-border: #dcdde1;
+  --color-footer-bg: #2c3e50;
+  --color-footer-text: #ecf0f1;
+  --max-width: 1024px;
+  --border-radius: 8px;
+  --shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== Header / Profile ===== */
+.profile-header {
+  background-color: var(--color-primary);
+  color: #ffffff;
+  text-align: center;
+  padding: 2rem 1rem 1.5rem;
+}
+
+.profile-photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 1rem;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.profile-name {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+  letter-spacing: 0.02em;
+}
+
+.profile-title {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.8);
+  font-weight: 400;
+}
+
+/* ===== Main Content ===== */
+main {
+  flex: 1;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+  width: 100%;
+}
+
+.section-heading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 1rem;
+  position: relative;
+  padding-bottom: 0.5rem;
+}
+
+.section-heading::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 3px;
+  background-color: var(--color-secondary);
+  border-radius: 2px;
+  margin-top: 0.4rem;
+}
+
+/* ===== Summary Section ===== */
+.summary {
+  margin-bottom: 2.5rem;
+}
+
+.summary p {
+  margin-bottom: 0.75rem;
+  font-size: 1rem;
+  color: #555;
+}
+
+/* ===== Apps Section ===== */
+.apps {
+  margin-bottom: 2.5rem;
+}
+
+.app-card {
+  background-color: var(--color-card-bg);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid var(--color-border);
+  transition: box-shadow 0.2s ease;
+}
+
+.app-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.app-card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.app-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.app-name {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.app-screenshot {
+  width: 100%;
+  border-radius: var(--border-radius);
+  margin-bottom: 1rem;
+  border: 1px solid var(--color-border);
+}
+
+.app-description {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.play-store-link {
+  display: inline-flex;
+  align-items: center;
+  background-color: var(--color-secondary);
+  color: #ffffff;
+  padding: 0.6rem 1.25rem;
+  border-radius: var(--border-radius);
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.play-store-link:hover,
+.play-store-link:focus-visible {
+  background-color: #2980b9;
+  color: #ffffff;
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+.play-store-link:focus-visible {
+  outline: 2px solid var(--color-secondary);
+  outline-offset: 2px;
+}
+
+.play-store-text {
+  /* Placeholder for potential icon addition */
+}
+
+/* ===== Contact Section ===== */
+.contact {
+  margin-bottom: 2rem;
+  background-color: var(--color-card-bg);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  padding: 1.5rem;
+  border: 1px solid var(--color-border);
+  text-align: center;
+}
+
+.contact p {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+.contact-link {
+  display: inline-block;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--color-secondary);
+  padding: 0.5rem 1rem;
+  border: 2px solid var(--color-secondary);
+  border-radius: var(--border-radius);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.contact-link:hover,
+.contact-link:focus-visible {
+  background-color: var(--color-secondary);
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* ===== Footer ===== */
+.site-footer {
+  background-color: var(--color-footer-bg);
+  color: var(--color-footer-text);
+  text-align: center;
+  padding: 1.5rem 1rem;
+  font-size: 0.85rem;
+  margin-top: auto;
+}
+
+.site-footer p {
+  opacity: 0.8;
+}
+
+/* ===== Responsive: Tablet (768px+) ===== */
+@media screen and (min-width: 768px) {
+  .profile-photo {
+    width: 150px;
+    height: 150px;
+  }
+
+  .profile-name {
+    font-size: 2.25rem;
+  }
+
+  .profile-title {
+    font-size: 1.125rem;
+  }
+
+  .profile-header {
+    padding: 3rem 2rem 2rem;
+  }
+
+  main {
+    padding: 2rem;
+  }
+
+  .section-heading {
+    font-size: 1.75rem;
+  }
+
+  .app-card {
+    padding: 1.75rem;
+  }
+
+  .app-card-header {
+    gap: 1rem;
+  }
+
+  .app-icon {
+    width: 56px;
+    height: 56px;
+  }
+
+  .app-name {
+    font-size: 1.4rem;
+  }
+
+  .contact {
+    padding: 2rem;
+  }
+}
+
+/* ===== Responsive: Desktop (1024px+) ===== */
+@media screen and (min-width: 1024px) {
+  .profile-photo {
+    width: 180px;
+    height: 180px;
+    border-width: 4px;
+  }
+
+  .profile-name {
+    font-size: 2.75rem;
+  }
+
+  .profile-title {
+    font-size: 1.25rem;
+  }
+
+  .profile-header {
+    padding: 4rem 2rem 2.5rem;
+  }
+
+  main {
+    padding: 2.5rem 2rem;
+  }
+
+  .section-heading {
+    font-size: 2rem;
+  }
+
+  .apps {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+
+  .apps > .section-heading {
+    grid-column: 1 / -1;
+  }
+
+  .app-card {
+    margin-bottom: 0;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .app-description {
+    flex-grow: 1;
+  }
+
+  .app-icon {
+    width: 64px;
+    height: 64px;
+  }
+
+  .contact {
+    padding: 2.5rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* ===== Reduced Motion ===== */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* ===== Print Styles ===== */
+@media print {
+  .profile-header {
+    background: #ffffff;
+    color: #000000;
+  }
+
+  .play-store-link {
+    background: #333;
+    color: #ffffff;
+  }
+}
